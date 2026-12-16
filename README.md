@@ -1,6 +1,8 @@
 # inventory-management-system
 A web-based Inventory Management System developed using HTML, CSS, JavaScript, PHP, and MySQL to manage product records, monitor stock levels, and streamline inventory operations through a user-friendly interface.
 
+Process of setup
+
 
 <h2 data-importer="text" align="left">Used to Develop</h2>
 
@@ -17,5 +19,13 @@ A web-based Inventory Management System developed using HTML, CSS, JavaScript, P
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
 </div>
+
+###
+
+<h2 data-importer="text" align="left">Process of set-up the project</h2>
+
+###
+
+<p data-importer="text" align="left">To use this project put this "inventory-management-system" in the XAMPP htdocs folder.<br>After then using the localhost run the app in the default browser.<br><br>Initialzed Default Passwords :-<br>Manager Profile Password: manager123<br>Staff Profile Password: staff123</p>
 
 ###
